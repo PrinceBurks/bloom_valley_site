@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="styles.css" rel="stylesheet" />
+  <title>Bloom Valley Nursery | Testimonials</title>
+</head>
+
+<body>
+  <header>
+    <div>
+      <img src="images/logo.png" alt="Bloom Valley Nursery logo" width="64" height="64" />
+      <h1>Bloom Valley Nursery</h1>
+    </div>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us / Contact</a></li>
+        <li><a href="testimonials.html" aria-current="page">Testimonials</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h2>Testimonials</h2>
+
+    <section aria-labelledby="testimonials-title">
+      <h3 id="testimonials-title">What Our Customers Say</h3>
+
+      <div>
+        <article>
+          <h4>"My plants finally stopped dying!"</h4>
+          <p>
+            The team helped me choose easy-care plants for my apartment and explained exactly how to water.
+            I left with a Spider Plant and it’s thriving.
+          </p>
+          <p><strong>- Jamie R.</strong></p>
+        </article>
+
+        <article>
+          <h4>"Great selection and even better advice."</h4>
+          <p>
+            We picked up a Maple Tree and got tips on placement and soil. Everything was clear and friendly.
+            We’ll be back for more outdoor plants.
+          </p>
+          <p><strong>- Morgan T.</strong></p>
+        </article>
+
+        <article>
+          <h4>"Perfect gift ideas."</h4>
+          <p>
+            I needed a last-minute gift and found a cute Bird House plus a plant. Staff helped me build a bundle
+            that looked amazing.
+          </p>
+          <p><strong>- Alex P.</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="community-title">
+      <h3 id="community-title">Community Involvement</h3>
+      <ul>
+        <li>Workshops for beginner plant care and repotting basics</li>
+        <li>Local school partnerships: classroom plant programs</li>
+        <li>Neighborhood clean-up and gardening volunteer days</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="events-title">
+      <h3 id="events-title">Events & Collaborations</h3>
+      <p>Check back often for seasonal events and local collaborations.</p>
+      <ul>
+        <li>Spring planting weekend (in-store demos + Q&amp;A)</li>
+        <li>Holiday greenery pop-up (wreaths, gifts, indoor favorites)</li>
+        <li>Collaboration spotlight: local makers and garden artisans</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Customer Feedback</h2>
+      <p class="muted">
+        Have you visited Bloom Valley Nursery? Share your experience below. Your feedback helps us grow.
+      </p>
+
+      <form id="feedback-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="fb-name">Name</label>
+          <input id="fb-name" name="fbName" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="form-row">
+          <label for="fb-rating">Rating</label>
+          <select id="fb-rating" name="fbRating" required>
+            <option value="" selected disabled>Select a rating</option>
+            <option value="5">5 - Excellent</option>
+            <option value="4">4 - Great</option>
+            <option value="3">3 - Good</option>
+            <option value="2">2 - Okay</option>
+            <option value="1">1 - Needs improvement</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="fb-message">Comments</label>
+          <textarea id="fb-message" name="fbMessage" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Submit Feedback</button>
+      </form>
+
+      <div class="feedback-wrap" aria-live="polite">
+        <h3 class="subhead">Recent Feedback</h3>
+        <div id="feedback-list" class="feedback-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <section aria-labelledby="subscribe-title">
+      <h2 id="subscribe-title">Subscribe</h2>
+      <form action="#" method="post">
+        <label for="subscribe-email">Email</label>
+        <input id="subscribe-email" name="email" type="email" placeholder="you@example.com" required />
+        <button id="subscribe-btn" type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="social-title">
+      <h2 id="social-title">Social</h2>
+      <ul>
+        <li><a href="#" aria-label="Bloom Valley Nursery on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Bloom Valley Nursery on Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="Bloom Valley Nursery on TikTok">TikTok</a></li>
+      </ul>
+    </section>
+
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About / Contact</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+      </ul>
+    </nav>
+
+    <p>&copy; <span id="year">2025</span> Bloom Valley Nursery</p>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+
+</html>

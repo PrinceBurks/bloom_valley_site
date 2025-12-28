@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="styles.css" rel="stylesheet" />
+  <title>Bloom Valley Nursery | About Us & Contact</title>
+</head>
+
+<body>
+
+  <header>
+    <div>
+      <img src="images/logo.png" alt="Bloom Valley Nursery logo" width="64" height="64" />
+      <h1>Bloom Valley Nursery</h1>
+    </div>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html" aria-current="page">About Us / Contact</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h2>About Bloom Valley Nursery</h2>
+
+    <section aria-labelledby="mission-title">
+      <h3 id="mission-title">Our Mission</h3>
+      <p>
+        Bloom Valley Nursery helps our community grow healthier, greener spaces through quality plants,
+        knowledgeable support, and sustainable practices.
+      </p>
+      <p>
+        We focus on easy-to-care-for options for beginners, plus seasonal selections for experienced gardeners.
+      </p>
+    </section>
+
+    <section aria-labelledby="sustainability-title">
+      <h3 id="sustainability-title">Sustainability</h3>
+      <ul>
+        <li>Responsible sourcing and seasonal inventory planning</li>
+        <li>Tips for water-wise plant care and long-lasting soil health</li>
+        <li>Encouraging reuse of pots and containers when possible</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="hours-title">
+      <h3 id="hours-title">Hours & Contact</h3>
+      <p><strong>Phone:</strong> (555) 123-4567</p>
+      <p><strong>Email:</strong> info@bloomvalleynursery.example</p>
+      <p><strong>Address:</strong> 123 Garden Lane, Yourtown, ST 00000</p>
+
+      <h4>Store Hours</h4>
+      <ul>
+        <li>Mon-Fri: 9:00 AM - 6:00 PM</li>
+        <li>Sat: 9:00 AM - 5:00 PM</li>
+        <li>Sun: 11:00 AM - 4:00 PM</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <section aria-labelledby="form-title">
+      <h3 id="form-title">Feedback & Custom Order Form</h3>
+      <p>
+        Use this form to leave feedback or request a custom order.
+      </p>
+
+      <form id="contact-form" action="#" method="post">
+        <fieldset>
+          <legend>Your Information</legend>
+
+          <label for="full-name">Full Name</label>
+          <input id="full-name" name="fullName" type="text" autocomplete="name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Feedback</legend>
+
+          <label for="feedback-topic">Topic</label>
+          <select id="feedback-topic" name="feedbackTopic">
+            <option value="general">General Feedback</option>
+            <option value="product">Product Question</option>
+            <option value="support">Plant Care Support</option>
+            <option value="website">Website Comment</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Custom Order Request</legend>
+
+          <label for="item-type">Requested Item</label>
+          <input id="item-type" name="itemType" type="text"
+            placeholder="Example: Spider plant, apple tree, potting soil" />
+
+          <label for="quantity">Quantity</label>
+          <input id="quantity" name="quantity" type="number" min="1" step="1" />
+
+          <label for="date-needed">Date Needed</label>
+          <input id="date-needed" name="dateNeeded" type="date" />
+
+          <fieldset>
+            <legend>Fulfillment Method</legend>
+            <label>
+              <input type="radio" name="fulfillment" value="pickup" checked />
+              Pickup
+            </label>
+            <label>
+              <input type="radio" name="fulfillment" value="delivery" />
+              Delivery
+            </label>
+          </fieldset>
+
+          <label for="notes">Additional Notes (optional)</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Color preference, size requests, etc."></textarea>
+        </fieldset>
+
+        <button type="submit" id="contact-submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <section aria-labelledby="subscribe-title">
+      <h2 id="subscribe-title">Subscribe</h2>
+      <form action="#" method="post">
+        <label for="subscribe-email">Email</label>
+        <input id="subscribe-email" name="email" type="email" placeholder="you@example.com" required />
+        <button id="subscribe-btn" type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="social-title">
+      <h2 id="social-title">Social</h2>
+      <ul>
+        <li><a href="#" aria-label="Bloom Valley Nursery on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Bloom Valley Nursery on Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="Bloom Valley Nursery on TikTok">TikTok</a></li>
+      </ul>
+    </section>
+
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About / Contact</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+      </ul>
+    </nav>
+
+    <p>&copy; <span id="year">2025</span> Bloom Valley Nursery</p>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+
+</html>

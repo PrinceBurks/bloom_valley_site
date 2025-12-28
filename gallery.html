@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="styles.css" rel="stylesheet" />
+  <title>Bloom Valley Nursery | Gallery</title>
+</head>
+
+<body>
+  <header>
+    <div>
+      <img src="images/logo.png" alt="Bloom Valley Nursery logo" width="64" height="64" />
+      <h1>Bloom Valley Nursery</h1>
+    </div>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="about.html">About Us / Contact</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h2>Gallery</h2>
+
+    <p>
+      <button type="button" id="view-cart">View Cart</button>
+    </p>
+
+    <table>
+      <caption>Featured products (select an item to add to cart)</caption>
+      <tbody>
+        <tr>
+          <td>
+            <figure>
+              <img src="images/Client1_AloePlant.png" alt="Aloe plant" width="220" />
+              <figcaption>
+                <strong>Aloe Plant</strong><br />
+                $12.99 &mdash; Low-maintenance indoor plant.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="Aloe Plant" data-price="12.99">Add to Cart</button>
+          </td>
+          <td>
+            <figure>
+              <img src="images/Client1_SpiderPlant.png" alt="Spider plant" width="220" />
+              <figcaption>
+                <strong>Spider Plant</strong><br />
+                $14.99 &mdash; Great for beginners.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="Spider Plant" data-price="14.99">Add to Cart</button>
+          </td>
+          <td>
+            <figure>
+              <img src="images/Client1_StringofPearls.png" alt="String of pearls plant" width="220" />
+              <figcaption>
+                <strong>String of Pearls</strong><br />
+                $16.99 &mdash; Bright light recommended.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="String of Pearls" data-price="16.99">Add to
+              Cart</button>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <figure>
+              <img src="images/Client1_AppleTree.png" alt="Apple tree" width="220" />
+              <figcaption>
+                <strong>Apple Tree</strong><br />
+                $49.99 &mdash; Seasonal outdoor tree.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="Apple Tree" data-price="49.99">Add to Cart</button>
+          </td>
+          <td>
+            <figure>
+              <img src="images/Client1_BirchTree.png" alt="Birch tree" width="220" />
+              <figcaption>
+                <strong>Birch Tree</strong><br />
+                $54.99 &mdash; Classic landscape tree.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="Birch Tree" data-price="54.99">Add to Cart</button>
+          </td>
+          <td>
+            <figure>
+              <img src="images/Client1_MapleTree.png" alt="Maple tree" width="220" />
+              <figcaption>
+                <strong>Maple Tree</strong><br />
+                $59.99 &mdash; Colorful fall foliage.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="Maple Tree" data-price="59.99">Add to Cart</button>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <figure>
+              <img src="images/Client1_PottingSoil.png" alt="Potting soil bag" width="220" />
+              <figcaption>
+                <strong>Potting Soil</strong><br />
+                $9.99 &mdash; Indoor &amp; outdoor use.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="Potting Soil" data-price="9.99">Add to Cart</button>
+          </td>
+          <td>
+            <figure>
+              <img src="images/Client1_WateringCan.png" alt="Watering can" width="220" />
+              <figcaption>
+                <strong>Watering Can</strong><br />
+                $18.99 &mdash; Easy-pour spout.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="Watering Can" data-price="18.99">Add to Cart</button>
+          </td>
+          <td>
+            <figure>
+              <img src="images/Client1_BirdHouse.png" alt="Birdhouse" width="220" />
+              <figcaption>
+                <strong>Birdhouse</strong><br />
+                $24.99 &mdash; Garden-friendly decor.
+              </figcaption>
+            </figure>
+            <button type="button" class="add-to-cart" data-name="Birdhouse" data-price="24.99">Add to Cart</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cart-actions" aria-label="Cart actions">
+      <button type="button" id="clear-cart">Clear Cart</button>
+      <button type="button" id="process-order">Process Order</button>
+    </div>
+
+    <dialog id="cart-modal">
+      <form method="dialog">
+        <header>
+          <h2>Your Cart</h2>
+          <button id="close-cart" value="cancel">Close</button>
+        </header>
+        <div id="cart-items">
+          <p>Your cart is empty.</p>
+        </div>
+        <footer>
+          <p>Total: $<span id="cart-total">0.00</span></p>
+          <button type="button" id="modal-clear-cart">Clear Cart</button>
+          <button type="button" id="modal-process-order">Process Order</button>
+        </footer>
+      </form>
+    </dialog>
+
+  </main>
+
+  <footer>
+    <section aria-labelledby="subscribe-title">
+      <h2 id="subscribe-title">Subscribe</h2>
+      <form action="#" method="post">
+        <label for="subscribe-email">Email</label>
+        <input id="subscribe-email" name="email" type="email" placeholder="you@example.com" required />
+        <button id="subscribe-btn" type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="social-title">
+      <h2 id="social-title">Social</h2>
+      <ul>
+        <li><a href="#" aria-label="Bloom Valley Nursery on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Bloom Valley Nursery on Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="Bloom Valley Nursery on TikTok">TikTok</a></li>
+      </ul>
+    </section>
+
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About / Contact</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+      </ul>
+    </nav>
+
+    <p>&copy; <span id="year">2025</span> Bloom Valley Nursery</p>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+
+</html>
